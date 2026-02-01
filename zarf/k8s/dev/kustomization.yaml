@@ -1,0 +1,10 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: rbac-system
+resources:
+  - ../base
+# Optional: patch image for local dev
+# images:
+#   - name: rbac:latest
+#     newName: localhost/rbac
+#     newTag: latest

@@ -1,0 +1,22 @@
+# Local dev stack for RBAC service.
+services:
+  rbac:
+    build:
+      context: ../..
+      dockerfile: zarf/docker/Dockerfile.rbac
+    ports:
+      - "3000:3000"
+    environment:
+      - SERVER_HOST=0.0.0.0
+      - SERVER_PORT=3000
+    # Optional: add DB and OTEL when needed
+    # depends_on:
+    #   - postgres
+  # postgres:
+  #   image: postgres:16-alpine
+  #   environment:
+  #     POSTGRES_USER: postgres
+  #     POSTGRES_PASSWORD: postgres
+  #     POSTGRES_DB: rbac
+  #   ports:
+  #     - "5432:5432"

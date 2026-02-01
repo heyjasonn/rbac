@@ -1,0 +1,42 @@
+# Build artifacts
+/bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test and coverage
+*.test
+*.out
+coverage.html
+coverage.out
+
+# Go workspace
+go.work
+
+# Vendor (optional; uncomment if not vendoring)
+# /vendor/
+
+# IDE and editor
+.idea/
+*.swp
+*.swo
+*~
+.vscode/
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+*.pem
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.docker/
+
+# Kubernetes
+kubeconfig
